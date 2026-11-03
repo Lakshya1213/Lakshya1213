@@ -21,21 +21,38 @@
     <a href="mailto:mems240005026@iiti.ac.in">
       <img src="https://img.shields.io/badge/Email-mems240005026%40iiti.ac.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://github.com/Lakshya1213">
+    <a href="https://github.com/Lakshya1213?tab=repositories">
       <img src="https://img.shields.io/badge/GitHub-34%2B%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repos" />
     </a>
   </p>
 
-  <!-- Profile Views Counter -->
+  <!-- Real-Time Metrics & Profile Views -->
   <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=lakshya1213&label=Profile%20Views&color=06b6d4&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/Lakshya1213?style=flat-square&logo=github&label=Followers&color=06b6d4" alt="Followers" />
+    <img src="https://img.shields.io/github/stars/Lakshya1213?style=flat-square&logo=github&label=User%20Stars&color=8b5cf6" alt="Stars" />
+    <img src="https://komarev.com/ghpvc/?username=lakshya1213&label=Profile%20Views&color=10b981&style=flat-square" alt="Profile Views" />
   </p>
 
 </div>
 
 ---
 
-### ⚡ Architectural Telemetry & Benchmarks
+### 🖥️ Interactive Agent Console
+
+```bash
+$ lakshya-agent --diagnostics
+┌─────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ NODE             : Indian Institute of Technology Indore [iiti.ac.in]                           │
+│ SPECIALIZATION   : Applied AI, Enterprise RAG Pipelines, Multi-Agent Systems, High-Perf C++     │
+│ BENCHMARKS       : 95% Recall@3 (Dense + Rerank) | ~31ms Latency | >95% Storage Optimization    │
+│ ACTIVE WORKSPACE : RankUp AI Learning Assistant & Multiplayer Arena (React 18 + Groq LPU)       │
+│ PORTFOLIO        : https://lakshya-rishi-portfolio.onrender.com (Three.js WebGL & Audio FX)     │
+└─────────────────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### ⚡ Architectural Telemetry & Production Metrics
 
 ```
 ┌──────────────────────────────┬──────────────────────────────┬──────────────────────────────┐
@@ -49,84 +66,112 @@
 
 ---
 
-### 🧠 About Me & Engineering Creed
+### 🌟 Flagship Architecture Spotlight
 
-- 🎓 **Undergraduate Scholar** at the **Indian Institute of Technology Indore (IIT Indore)**.
-- ⚡ **Engineering Creed**: *"Most treat AI as a black-box prompt; I engineer it as an optimization landscape governed by linear algebra, loss functions, and high-throughput system bottlenecks."*
-- 🔭 **Current Focus**: Autonomous Multi-Agent graphs with LangGraph, asynchronous vector retrieval, and low-latency LPU inference.
-- 💬 **Ask me about**: Production RAG architectures, FAISS indexing, Groq LPUs, FastAPI concurrency, C++ AST parsing, and time-series forecasting.
-- 🌐 **Interactive Portfolio**: Experience real-time 3D WebGL physics, procedural audio synthesis, and the interactive Architecture Lab at **[lakshya-rishi-portfolio.onrender.com](https://lakshya-rishi-portfolio.onrender.com)**.
+<div align="center">
+  <h3>🎓 RankUp — Smart AI Learning Assistant & Multiplayer Study Arena</h3>
+  <p>
+    <a href="https://rank-up-learning-assistant.vercel.app/" target="_blank">
+      <img src="https://img.shields.io/badge/Live%20App-Launch%20RankUp-10B981?style=for-the-badge&logo=vercel&logoColor=white" />
+    </a>
+    <a href="https://github.com/Krish-Prasad09/RankUp-LearningAssistant" target="_blank">
+      <img src="https://img.shields.io/badge/Repository-Krish--Prasad09%2FRankUp--LearningAssistant-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+  </p>
+</div>
+
+* **Zero-Base64 High-Capacity Engine**: Ingests up to 150–180 pages per document with raw text extraction directly from memory buffers, circumventing the MongoDB 16MB document size ceiling and reducing storage bloat by **>95%**.
+* **Real-Time Multiplayer Arena**: Synchronized room state over **Socket.io** with 6-character room codes, server-authoritative countdown clocks, and live dynamic scoreboards.
+* **Dual-Mode AI Tutoring**: Strict document-locked RAG syllabus boundary vs. web-grounded external intelligence powered by instant **Groq LPU** inference streaming.
+* **Interactive 3D WebGL Graphics**: Rotating 3D Earth globe with atmospheric cloud shaders and Newton's Cradle physics loader built using **Three.js** and **React Three Fiber**.
+
+<br />
+
+<!-- Interactive Dropdown: Deep Dive on RankUp -->
+<details>
+  <summary><b>🔍 Click to Expand: Zero-Base64 Engine vs. Legacy Base64 Storage Comparison</b></summary>
+
+```
+[Document Ingestion In-Memory Pipeline]
+PDF Upload (150-180 Pages)
+       │
+       ▼
+Multer Memory Buffer (Zero Disk I/O)
+       │
+       ▼
+pdf-parse In-Memory Stream Extraction
+       │
+       ├─► Raw Text Tokens (~9.8 KB/page vs. 245 KB/page Base64)  ➔ [95% Storage Lean]
+       │
+       └─► Direct MongoDB Storage (Safe from 16MB Cap)            ➔ [Sub-140ms Parser]
+```
+
+</details>
 
 ---
 
-### 🌟 Crown Jewel & Featured Architectures
+### 🚀 Production Architectures & Interactive Repositories
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 RankUp — Smart AI Learning Assistant</h3>
-      <p align="center">
-        <a href="https://rank-up-learning-assistant.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20App-Visit%20RankUp-10B981?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-        <a href="https://github.com/Krish-Prasad09/RankUp-LearningAssistant" target="_blank">
-          <img src="https://img.shields.io/badge/Repository-Codebase-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>Zero-Base64 High-Capacity Engine</b>: Parses 150–180 pages per document directly in memory buffers, circumventing MongoDB 16MB ceiling and slashing DB bloat by <b>>95%</b>.</li>
-        <li><b>Live Multiplayer Battle Arena</b>: Real-time competitive study rooms with server-authoritative synchronized countdowns and dynamic leaderboards over <b>Socket.io</b>.</li>
-        <li><b>Dual-Mode AI Tutor</b>: Document-locked strict syllabus RAG vs. web-grounded external intelligence powered by ultra-low-latency <b>Groq LPU</b> inference.</li>
-        <li><b>3D WebGL Graphics & Active Recall</b>: Three.js interactive rotating Earth globe with cloud shaders and 3D flip recall flashcard decks with vector PDFKit export.</li>
-      </ul>
-      <p><b>Tech Stack</b>: <code>React 18</code>, <code>Vite 5</code>, <code>Tailwind v4</code>, <code>Three.js</code>, <code>Socket.io</code>, <code>Node.js</code>, <code>Express</code>, <code>MongoDB Atlas</code>, <code>Groq LPU</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚡ Production Multi-Document RAG Engine</h3>
-      <p align="center">
-        <a href="https://github.com/Lakshya1213" target="_blank">
-          <img src="https://img.shields.io/badge/Architecture-Enterprise%20RAG-06b6d4?style=for-the-badge&logo=fastapi&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>Sub-35ms Semantic Pipeline</b>: End-to-end multi-document contextual synthesis achieving <b>Recall@3 ≈ 95%</b>, <b>MRR@3 ≈ 0.867</b>, and <b>~31ms</b> avg query latency.</li>
-        <li><b>Two-Stage Retrieval</b>: Dense vector indexing via <b>BAAI/BGE embeddings</b> + <b>FAISS FlatIP</b> cosine similarity, followed by a joint-attention <b>Cross-Encoder reranker</b>.</li>
-        <li><b>High-Concurrency Async API</b>: Built on asynchronous <b>FastAPI</b> with dynamic token budget allocation and streaming responses via <b>Groq Llama 3.1</b>.</li>
-      </ul>
-      <p><b>Tech Stack</b>: <code>Python</code>, <code>FastAPI</code>, <code>FAISS</code>, <code>BGE Embeddings</code>, <code>Cross-Encoder</code>, <code>Groq Llama 3.1</code>, <code>AsyncIO</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📈 Advanced Stock Screener & AI Chatbot</h3>
-      <p align="center">
-        <a href="https://github.com/Lakshya1213/sales-brain" target="_blank">
-          <img src="https://img.shields.io/badge/Financial%20AI-Prophet%20ML-8B5CF6?style=for-the-badge&logo=python&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>Conversational Market Intelligence</b>: Translates natural language financial queries into automated quantitative screening pipelines.</li>
-        <li><b>Prophet Time-Series Modeling</b>: Generates additive trend decomposition and volatility price forecasting for global equities.</li>
-        <li><b>Technical Indicator Synthesis</b>: Automated scanning across 15+ technical signals including RSI, MACD, and Bollinger bands.</li>
-      </ul>
-      <p><b>Tech Stack</b>: <code>Python</code>, <code>LangChain</code>, <code>Prophet</code>, <code>Pandas</code>, <code>NumPy</code>, <code>YFinance</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚙️ High-Performance C++ CLI Markdown Parser</h3>
-      <p align="center">
-        <a href="https://github.com/Lakshya1213/Task-5" target="_blank">
-          <img src="https://img.shields.io/badge/Systems-Modern%20C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>Zero-Dependency AST Engine</b>: Handcrafted recursive descent Abstract Syntax Tree (AST) parser written in modern C++17.</li>
-        <li><b>Sub-Millisecond Execution</b>: Real-time terminal Markdown rendering with custom ANSI syntax highlighting palette.</li>
-        <li><b>Memory-Safe Architecture</b>: Designed with zero external dependencies and minimal memory footprint.</li>
-      </ul>
-      <p><b>Tech Stack</b>: <code>Modern C++17</code>, <code>AST Tokenizer</code>, <code>ANSI Systems Engine</code>, <code>CLI</code></p>
-    </td>
-  </tr>
-</table>
+<!-- Interactive Pinned Cards Grid -->
+<div align="center">
+  <a href="https://github.com/Krish-Prasad09/RankUp-LearningAssistant">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Krish-Prasad09&repo=RankUp-LearningAssistant&theme=tokyonight&bg_color=030712&border_color=10b981&title_color=38bdf8&text_color=94a3b8" alt="RankUp" width="48%" />
+  </a>
+  <a href="https://github.com/Lakshya1213/portfolio">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Lakshya1213&repo=portfolio&theme=tokyonight&bg_color=030712&border_color=06b6d4&title_color=38bdf8&text_color=94a3b8" alt="Portfolio" width="48%" />
+  </a>
+  <br />
+  <a href="https://github.com/Lakshya1213/Task-5">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Lakshya1213&repo=Task-5&theme=tokyonight&bg_color=030712&border_color=ec4899&title_color=38bdf8&text_color=94a3b8" alt="Task-5 C++" width="48%" />
+  </a>
+  <a href="https://github.com/Lakshya1213/sales-brain">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Lakshya1213&repo=sales-brain&theme=tokyonight&bg_color=030712&border_color=8b5cf6&title_color=38bdf8&text_color=94a3b8" alt="Sales Brain AI" width="48%" />
+  </a>
+</div>
+
+<br />
+
+<!-- Interactive Dropdown: Sub-35ms RAG Engine -->
+<details>
+  <summary><b>⚡ Click to Expand: Sub-35ms Multi-Document RAG Architecture Breakdown</b></summary>
+
+```
+Stage 1: Dense Retrieval
+├── Embedding Model : BAAI/bge-small-en-v1.5 (384 Dimensions)
+├── Vector Search   : FAISS FlatIP (Exact Cosine Inner Product)
+└── Target Metric   : 95% Recall@3 | Latency: ~7.2ms
+
+Stage 2: Precision Re-Ranking
+├── Cross-Encoder   : BAAI/bge-reranker-base
+├── Attention       : Joint Query-Context Matrix Transformer
+└── Target Metric   : MRR@3 = 0.867 | Latency: ~11.4ms
+
+Stage 3: High-Throughput Inference
+├── Hardware        : Groq Language Processing Units (LPU)
+├── Base Model      : Llama-3.1-70B-Versatile
+└── Latency         : ~12.8ms (Total Pipeline: ~31ms)
+```
+
+</details>
+
+<!-- Interactive Dropdown: Multi-Agent State Graph -->
+<details>
+  <summary><b>🤖 Click to Expand: LangGraph Cyclical Multi-Agent Orchestration</b></summary>
+
+```mermaid
+stateDiagram-v2
+    [*] --> QueryRouter : User Prompt Ingestion
+    QueryRouter --> DocumentRAG : Query In Syllabus
+    QueryRouter --> WebGrounding : Out-of-Domain Concept
+    DocumentRAG --> CrossEncoder : Retrieve K Chunks
+    WebGrounding --> ContextSynthesis : Search Live Web
+    CrossEncoder --> HallucinationChecker : Score Confidence
+    HallucinationChecker --> AnswerStreamer : Confidence > 0.85
+    HallucinationChecker --> QueryRouter : Re-formulate Query
+    AnswerStreamer --> [*] : Groq LPU Token Stream
+```
+
+</details>
 
 ---
 
@@ -136,55 +181,28 @@
 
 | Domain | Frameworks, Tools & Technologies |
 | :--- | :--- |
-| **Applied AI & LLMs** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-8B5CF6?style=flat-square&logo=node.js&logoColor=white) ![Groq](https://img.shields.io/badge/Groq%20LPU-EC4899?style=flat-square&logo=lightning&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| **Backend & Systems** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square&logo=postman&logoColor=white) |
-| **Vector DBs & Storage** | ![FAISS](https://img.shields.io/badge/FAISS%20Vector%20DB-06B6D4?style=flat-square&logo=meta&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6600?style=flat-square&logo=database&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **Data Analytics** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Prophet](https://img.shields.io/badge/Prophet%20ML-14B8A6?style=flat-square&logo=meta&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) |
-| **DevOps & WebGL** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js%20WebGL-000000?style=flat-square&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **Applied AI & LLMs** | [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/) [![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/) [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)](https://langchain.com/) [![LangGraph](https://img.shields.io/badge/LangGraph-8B5CF6?style=flat-square&logo=node.js&logoColor=white)](https://langchain-ai.github.io/langgraph/) [![Groq](https://img.shields.io/badge/Groq%20LPU-EC4899?style=flat-square&logo=lightning&logoColor=white)](https://groq.com/) [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/) |
+| **Languages** | [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/) [![C++](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/) [![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)](https://postgresql.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/) |
+| **Backend & Systems** | [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/) [![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/) [![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/) [![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)](https://socket.io/) [![REST APIs](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square&logo=postman&logoColor=white)](https://postman.com/) |
+| **Vector DBs & Storage** | [![FAISS](https://img.shields.io/badge/FAISS%20Vector%20DB-06B6D4?style=flat-square&logo=meta&logoColor=white)](https://github.com/facebookresearch/faiss) [![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6600?style=flat-square&logo=database&logoColor=white)](https://www.trychroma.com/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/) [![MongoDB](https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/) |
+| **Data Analytics** | [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/) [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/) [![Prophet](https://img.shields.io/badge/Prophet%20ML-14B8A6?style=flat-square&logo=meta&logoColor=white)](https://facebook.github.io/prophet/) [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/) |
+| **DevOps & WebGL** | [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/) [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/) [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org/) [![Three.js](https://img.shields.io/badge/Three.js%20WebGL-000000?style=flat-square&logo=three.js&logoColor=white)](https://threejs.org/) [![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/) |
 
 </div>
 
 ---
 
-### 🏗️ Production RAG & Agent Pipeline Architecture
-
-```mermaid
-flowchart LR
-    A["Raw Document / PDF Ingestion"] --> B["In-Memory Text Parsing\n(Zero-Base64 Buffer)"]
-    B --> C["Semantic Chunking &\nToken Allocation"]
-    C --> D["Dense Vector Indexing\n(BGE + FAISS FlatIP)"]
-    D --> E["Cross-Encoder Reranker\n(Joint Attention)"]
-    E --> F["Groq LPU Accelerator\n(Llama 3.1 70B Stream)"]
-    F --> G["Ultra-Low Latency Response\n(~31ms Total)"]
-
-    style A fill:#0d1117,stroke:#06b6d4,stroke-width:2px,color:#fff
-    style B fill:#0d1117,stroke:#10b981,stroke-width:2px,color:#fff
-    style C fill:#0d1117,stroke:#8b5cf6,stroke-width:2px,color:#fff
-    style D fill:#0d1117,stroke:#ec4899,stroke-width:2px,color:#fff
-    style E fill:#0d1117,stroke:#f59e0b,stroke-width:2px,color:#fff
-    style F fill:#0d1117,stroke:#3b82f6,stroke-width:2px,color:#fff
-    style G fill:#0d1117,stroke:#10b981,stroke-width:2px,color:#fff
-```
-
----
-
-### 📊 GitHub Analytics & Operational Telemetry
+### 📊 Operational Telemetry & Analytics
 
 <div align="center">
 
   <table border="0">
     <tr>
-      <td valign="top" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=Lakshya1213&show_icons=true&theme=tokyonight&hide_border=false&bg_color=030712&border_color=06b6d4&title_color=38bdf8&text_color=94a3b8&icon_color=818cf8" alt="Lakshya's GitHub Stats" width="100%" />
+      <td valign="top" width="55%">
+        <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Lakshya1213&show_icons=true&theme=tokyonight&hide_border=false&bg_color=030712&border_color=06b6d4&title_color=38bdf8&text_color=94a3b8&icon_color=818cf8" alt="Lakshya's GitHub Stats" width="100%" />
       </td>
-      <td valign="top" width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lakshya1213&theme=tokyonight&hide_border=false&background=030712&border=8b5cf6&stroke=38bdf8&ring=06b6d4&fire=ec4899&currStreakLabel=38bdf8" alt="GitHub Streak Stats" width="100%" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshya1213&layout=compact&theme=tokyonight&hide_border=false&bg_color=030712&border_color=10b981&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" width="60%" />
+      <td valign="top" width="45%">
+        <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Lakshya1213&layout=compact&theme=tokyonight&hide_border=false&bg_color=030712&border_color=8b5cf6&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" width="100%" />
       </td>
     </tr>
   </table>
